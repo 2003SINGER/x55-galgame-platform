@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "game_id": "sakuranouta10th",
+  "name": "樱之诗10周年",
+  "default_host": "aether",
+  "hosts": {
+    "aether": {
+      "resource_path": "/storage/x55-tf2/x55-tf2-games/sakuranouta10th",
+      "save_root": "saves/sakuranouta10th/aether",
+      "overrides": {
+        "display": {
+          "stage_size": [
+            1280,
+            720
+          ]
+        }
+      },
+      "save_root_actual": null
+    },
+    "artemis-compat": {
+      "resource_path": "/storage/x55-tf2/x55-tf2-games/sakuranouta10th",
+      "save_root": null,
+      "overrides": {
+        "display": {
+          "stage_size": [
+            1920,
+            1080
+          ]
+        }
+      },
+      "save_root_actual": null
+    }
+  }
+}

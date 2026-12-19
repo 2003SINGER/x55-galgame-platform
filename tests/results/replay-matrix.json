@@ -1,0 +1,461 @@
+{
+  "expected_full_stick_0.5s_screen_px": 300.0,
+  "rows": [
+    {
+      "host": "aether",
+      "stage": "1024x768",
+      "hz": 20,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "screen",
+      "stage_target": [
+        832.0,
+        384.0
+      ]
+    },
+    {
+      "host": "aether",
+      "stage": "1024x768",
+      "hz": 30,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "screen",
+      "stage_target": [
+        832.0,
+        384.0
+      ]
+    },
+    {
+      "host": "aether",
+      "stage": "1024x768",
+      "hz": 60,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "screen",
+      "stage_target": [
+        832.0,
+        384.0
+      ]
+    },
+    {
+      "host": "aether",
+      "stage": "1024x768",
+      "hz": 120,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "screen",
+      "stage_target": [
+        832.0,
+        384.0
+      ]
+    },
+    {
+      "host": "aether",
+      "stage": "1280x720",
+      "hz": 20,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "screen",
+      "stage_target": [
+        940.0,
+        360.0
+      ]
+    },
+    {
+      "host": "aether",
+      "stage": "1280x720",
+      "hz": 30,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "screen",
+      "stage_target": [
+        940.0,
+        360.0
+      ]
+    },
+    {
+      "host": "aether",
+      "stage": "1280x720",
+      "hz": 60,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "screen",
+      "stage_target": [
+        940.0,
+        360.0
+      ]
+    },
+    {
+      "host": "aether",
+      "stage": "1280x720",
+      "hz": 120,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "screen",
+      "stage_target": [
+        940.0,
+        360.0
+      ]
+    },
+    {
+      "host": "aether",
+      "stage": "1920x1080",
+      "hz": 20,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "screen",
+      "stage_target": [
+        1410.0,
+        540.0
+      ]
+    },
+    {
+      "host": "aether",
+      "stage": "1920x1080",
+      "hz": 30,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "screen",
+      "stage_target": [
+        1410.0,
+        540.0
+      ]
+    },
+    {
+      "host": "aether",
+      "stage": "1920x1080",
+      "hz": 60,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "screen",
+      "stage_target": [
+        1410.0,
+        540.0
+      ]
+    },
+    {
+      "host": "aether",
+      "stage": "1920x1080",
+      "hz": 120,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "screen",
+      "stage_target": [
+        1410.0,
+        540.0
+      ]
+    },
+    {
+      "host": "artemis-compat",
+      "stage": "1024x768",
+      "hz": 20,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        832.0,
+        384.0
+      ],
+      "adapter_target_space": "stage",
+      "stage_target": [
+        832.0,
+        384.0
+      ]
+    },
+    {
+      "host": "artemis-compat",
+      "stage": "1024x768",
+      "hz": 30,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        832.0,
+        384.0
+      ],
+      "adapter_target_space": "stage",
+      "stage_target": [
+        832.0,
+        384.0
+      ]
+    },
+    {
+      "host": "artemis-compat",
+      "stage": "1024x768",
+      "hz": 60,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        832.0,
+        384.0
+      ],
+      "adapter_target_space": "stage",
+      "stage_target": [
+        832.0,
+        384.0
+      ]
+    },
+    {
+      "host": "artemis-compat",
+      "stage": "1024x768",
+      "hz": 120,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        832.0,
+        384.0
+      ],
+      "adapter_target_space": "stage",
+      "stage_target": [
+        832.0,
+        384.0
+      ]
+    },
+    {
+      "host": "artemis-compat",
+      "stage": "1280x720",
+      "hz": 20,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "stage",
+      "stage_target": [
+        940.0,
+        360.0
+      ]
+    },
+    {
+      "host": "artemis-compat",
+      "stage": "1280x720",
+      "hz": 30,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "stage",
+      "stage_target": [
+        940.0,
+        360.0
+      ]
+    },
+    {
+      "host": "artemis-compat",
+      "stage": "1280x720",
+      "hz": 60,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "stage",
+      "stage_target": [
+        940.0,
+        360.0
+      ]
+    },
+    {
+      "host": "artemis-compat",
+      "stage": "1280x720",
+      "hz": 120,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        940.0,
+        360.0
+      ],
+      "adapter_target_space": "stage",
+      "stage_target": [
+        940.0,
+        360.0
+      ]
+    },
+    {
+      "host": "artemis-compat",
+      "stage": "1920x1080",
+      "hz": 20,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        1410.0,
+        540.0
+      ],
+      "adapter_target_space": "stage",
+      "stage_target": [
+        1410.0,
+        540.0
+      ]
+    },
+    {
+      "host": "artemis-compat",
+      "stage": "1920x1080",
+      "hz": 30,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        1410.0,
+        540.0
+      ],
+      "adapter_target_space": "stage",
+      "stage_target": [
+        1410.0,
+        540.0
+      ]
+    },
+    {
+      "host": "artemis-compat",
+      "stage": "1920x1080",
+      "hz": 60,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        1410.0,
+        540.0
+      ],
+      "adapter_target_space": "stage",
+      "stage_target": [
+        1410.0,
+        540.0
+      ]
+    },
+    {
+      "host": "artemis-compat",
+      "stage": "1920x1080",
+      "hz": 120,
+      "screen_delta": [
+        300.0,
+        0.0
+      ],
+      "distance_screen": 300.0,
+      "adapter_target": [
+        1410.0,
+        540.0
+      ],
+      "adapter_target_space": "stage",
+      "stage_target": [
+        1410.0,
+        540.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "host_id": "aether",
+  "adapter_id": "aether-sim",
+  "lifecycle": "x55_run",
+  "input_mode": "internal_pointer",
+  "exit_method": "sigterm",
+  "display": {
+    "stage_size": [
+      1280,
+      720
+    ],
+    "fit": "contain"
+  },
+  "cursor": {
+    "owner": "host",
+    "hide_after_ms": 3000,
+    "shape": "square_12"
+  },
+  "input": {
+    "dpad_mode": "native_nav"
+  },
+  "exit": {
+    "normal_chord": true
+  },
+  "bindings": [
+    {
+      "action": "confirm",
+      "source": "a",
+      "emit": "pointer_left"
+    },
+    {
+      "action": "back",
+      "source": "b",
+      "emit": "pointer_right"
+    },
+    {
+      "action": "start",
+      "source": "start",
+      "emit": "pointer_right"
+    },
+    {
+      "action": "secondary",
+      "source": "x",
+      "emit": "key:0x20"
+    },
+    {
+      "action": "history",
+      "source": "y",
+      "emit": "key:0x21"
+    },
+    {
+      "action": "dpad_up",
+      "source": "dpad_up",
+      "emit": "native:dpad_up"
+    },
+    {
+      "action": "dpad_down",
+      "source": "dpad_down",
+      "emit": "native:dpad_down"
+    },
+    {
+      "action": "dpad_left",
+      "source": "dpad_left",
+      "emit": "native:dpad_left"
+    },
+    {
+      "action": "dpad_right",
+      "source": "dpad_right",
+      "emit": "native:dpad_right"
+    }
+  ],
+  "notes": "Reference aether-pad policy: internal screen pointer, 600 screen px/s, host-drawn 12x12 cursor. START maps to the host's native right-click menu key until a dedicated game menu key is confirmed."
+}

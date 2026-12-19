@@ -1,0 +1,14 @@
+{
+  "schema_version": 2,
+  "supported_schema_versions": [
+    1,
+    2
+  ],
+  "hosts": 3,
+  "games": 3,
+  "resolved_pairs": 7,
+  "save_roots": 6,
+  "verified_save_roots": 0,
+  "unverified_save_roots": 6,
+  "legacy_migrations": 0
+}

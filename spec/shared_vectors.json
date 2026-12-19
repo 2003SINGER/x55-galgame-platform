@@ -1,0 +1,1737 @@
+{
+  "vector_schema_version": 1,
+  "policy_version": "x55-platform-v1.1",
+  "generated_by": "tools/generate_shared_vectors.py",
+  "python_reference": "x55platform/input_core.py + x55platform/viewport.py + x55platform/replay.py",
+  "cpp_header": "cpp/include/x55/input_policy.hpp",
+  "summary_fields": [
+    "blocked",
+    "cursor_visible",
+    "distance_screen",
+    "exit_request_count",
+    "exit_requests",
+    "final_screen_x",
+    "final_screen_y",
+    "key_down",
+    "key_up",
+    "native_down",
+    "native_events",
+    "native_up",
+    "pointer_down_0",
+    "pointer_down_1",
+    "pointer_moves",
+    "pointer_up_0",
+    "pointer_up_1",
+    "system_emergency"
+  ],
+  "cases": [
+    {
+      "name": "full_right_20",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 20,
+      "duration_ms": 500,
+      "events": [
+        {
+          "t_ms": 0.0,
+          "kind": "axis",
+          "lx": 1.0,
+          "ly": 0.0
+        },
+        {
+          "t_ms": 500.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": 0.0
+        }
+      ],
+      "expected": {
+        "distance_screen": 300.0,
+        "final_screen_x": 940.0,
+        "final_screen_y": 360.0,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 10,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "full_right_30",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 30,
+      "duration_ms": 500,
+      "events": [
+        {
+          "t_ms": 0.0,
+          "kind": "axis",
+          "lx": 1.0,
+          "ly": 0.0
+        },
+        {
+          "t_ms": 500.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": 0.0
+        }
+      ],
+      "expected": {
+        "distance_screen": 300.0000000000002,
+        "final_screen_x": 940.0000000000002,
+        "final_screen_y": 360.0,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 15,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "full_right_60",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 60,
+      "duration_ms": 500,
+      "events": [
+        {
+          "t_ms": 0.0,
+          "kind": "axis",
+          "lx": 1.0,
+          "ly": 0.0
+        },
+        {
+          "t_ms": 500.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": 0.0
+        }
+      ],
+      "expected": {
+        "distance_screen": 299.99999999999943,
+        "final_screen_x": 939.9999999999994,
+        "final_screen_y": 360.0,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 30,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "full_right_120",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 120,
+      "duration_ms": 500,
+      "events": [
+        {
+          "t_ms": 0.0,
+          "kind": "axis",
+          "lx": 1.0,
+          "ly": 0.0
+        },
+        {
+          "t_ms": 500.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": 0.0
+        }
+      ],
+      "expected": {
+        "distance_screen": 300.00000000000114,
+        "final_screen_x": 940.0000000000011,
+        "final_screen_y": 360.0,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 60,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "artemis_1024_full_right_60",
+      "host_id": "artemis-compat",
+      "stage_size": [
+        1024,
+        768
+      ],
+      "hz": 60,
+      "duration_ms": 500,
+      "events": [
+        {
+          "t_ms": 0.0,
+          "kind": "axis",
+          "lx": 1.0,
+          "ly": 0.0
+        },
+        {
+          "t_ms": 500.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": 0.0
+        }
+      ],
+      "expected": {
+        "distance_screen": 299.99999999999943,
+        "final_screen_x": 939.9999999999994,
+        "final_screen_y": 360.0,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 30,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "artemis_ultrawide_full_right_60",
+      "host_id": "artemis-compat",
+      "stage_size": [
+        2560,
+        1080
+      ],
+      "hz": 60,
+      "duration_ms": 500,
+      "events": [
+        {
+          "t_ms": 0.0,
+          "kind": "axis",
+          "lx": 1.0,
+          "ly": 0.0
+        },
+        {
+          "t_ms": 500.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": 0.0
+        }
+      ],
+      "expected": {
+        "distance_screen": 299.99999999999943,
+        "final_screen_x": 939.9999999999994,
+        "final_screen_y": 360.0,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 30,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "diagonal_200ms_60",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 60,
+      "duration_ms": 200,
+      "events": [
+        {
+          "t_ms": 0.0,
+          "kind": "axis",
+          "lx": 1.0,
+          "ly": 1.0
+        },
+        {
+          "t_ms": 200.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": 0.0
+        }
+      ],
+      "expected": {
+        "distance_screen": 119.99999999999984,
+        "final_screen_x": 724.8528137423855,
+        "final_screen_y": 444.8528137423857,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 12,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "below_deadzone_60",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 60,
+      "duration_ms": 500,
+      "events": [
+        {
+          "t_ms": 0.0,
+          "kind": "axis",
+          "lx": 0.15,
+          "ly": 0.0
+        },
+        {
+          "t_ms": 500.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": 0.0
+        }
+      ],
+      "expected": {
+        "distance_screen": 0.0,
+        "final_screen_x": 640.0,
+        "final_screen_y": 360.0,
+        "cursor_visible": 0,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 0,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "half_stick_1000_60",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 60,
+      "duration_ms": 1000,
+      "events": [
+        {
+          "t_ms": 0.0,
+          "kind": "axis",
+          "lx": 0.5,
+          "ly": 0.0
+        },
+        {
+          "t_ms": 1000.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": 0.0
+        }
+      ],
+      "expected": {
+        "distance_screen": 176.95822451180788,
+        "final_screen_x": 816.9582245118079,
+        "final_screen_y": 360.0,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 60,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "cursor_visible_3499_60",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 60,
+      "duration_ms": 3499,
+      "events": [
+        {
+          "t_ms": 0.0,
+          "kind": "axis",
+          "lx": 1.0,
+          "ly": null
+        },
+        {
+          "t_ms": 500.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": null
+        }
+      ],
+      "expected": {
+        "distance_screen": 299.99999999999943,
+        "final_screen_x": 939.9999999999994,
+        "final_screen_y": 360.0,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 30,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "cursor_hidden_3500_60",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 60,
+      "duration_ms": 3500,
+      "events": [
+        {
+          "t_ms": 0.0,
+          "kind": "axis",
+          "lx": 1.0,
+          "ly": null
+        },
+        {
+          "t_ms": 500.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": null
+        }
+      ],
+      "expected": {
+        "distance_screen": 299.99999999999943,
+        "final_screen_x": 939.9999999999994,
+        "final_screen_y": 360.0,
+        "cursor_visible": 0,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 30,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "short_click_20hz_aether",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 20,
+      "duration_ms": 100,
+      "events": [
+        {
+          "t_ms": 10.0,
+          "kind": "button",
+          "source": "a",
+          "down": true
+        },
+        {
+          "t_ms": 30.0,
+          "kind": "button",
+          "source": "a",
+          "down": false
+        }
+      ],
+      "expected": {
+        "distance_screen": 0.0,
+        "final_screen_x": 640.0,
+        "final_screen_y": 360.0,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 0,
+        "pointer_down_0": 1,
+        "pointer_up_0": 1,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "short_click_and_back_60hz_artemis",
+      "host_id": "artemis-compat",
+      "stage_size": [
+        1024,
+        768
+      ],
+      "hz": 60,
+      "duration_ms": 120,
+      "events": [
+        {
+          "t_ms": 10.0,
+          "kind": "button",
+          "source": "a",
+          "down": true
+        },
+        {
+          "t_ms": 30.0,
+          "kind": "button",
+          "source": "a",
+          "down": false
+        },
+        {
+          "t_ms": 60.0,
+          "kind": "button",
+          "source": "b",
+          "down": true
+        },
+        {
+          "t_ms": 80.0,
+          "kind": "button",
+          "source": "b",
+          "down": false
+        }
+      ],
+      "expected": {
+        "distance_screen": 0.0,
+        "final_screen_x": 640.0,
+        "final_screen_y": 360.0,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 0,
+        "pointer_down_0": 1,
+        "pointer_up_0": 1,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 1,
+        "key_up": 1,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "native_tap_60",
+      "host_id": "native-pad",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 60,
+      "duration_ms": 100,
+      "events": [
+        {
+          "t_ms": 10.0,
+          "kind": "button",
+          "source": "a",
+          "down": true
+        },
+        {
+          "t_ms": 40.0,
+          "kind": "button",
+          "source": "a",
+          "down": false
+        }
+      ],
+      "expected": {
+        "distance_screen": 0.0,
+        "final_screen_x": 640.0,
+        "final_screen_y": 360.0,
+        "cursor_visible": 0,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 0,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 1,
+        "native_up": 1,
+        "native_events": 2
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "start_alone_aether_60",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 60,
+      "duration_ms": 400,
+      "events": [
+        {
+          "t_ms": 100.0,
+          "kind": "button",
+          "source": "start",
+          "down": true
+        },
+        {
+          "t_ms": 250.0,
+          "kind": "button",
+          "source": "start",
+          "down": false
+        }
+      ],
+      "expected": {
+        "distance_screen": 0.0,
+        "final_screen_x": 640.0,
+        "final_screen_y": 360.0,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 0,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 1,
+        "pointer_up_1": 1,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "exit_chord_60",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 60,
+      "duration_ms": 1000,
+      "events": [
+        {
+          "t_ms": 100.0,
+          "kind": "button",
+          "source": "select",
+          "down": true
+        },
+        {
+          "t_ms": 100.0,
+          "kind": "button",
+          "source": "start",
+          "down": true
+        },
+        {
+          "t_ms": 800.0,
+          "kind": "button",
+          "source": "select",
+          "down": false
+        },
+        {
+          "t_ms": 800.0,
+          "kind": "button",
+          "source": "start",
+          "down": false
+        }
+      ],
+      "expected": {
+        "distance_screen": 0.0,
+        "final_screen_x": 640.0,
+        "final_screen_y": 360.0,
+        "cursor_visible": 0,
+        "blocked": 0,
+        "exit_requests": 1,
+        "exit_request_count": 1,
+        "system_emergency": 0,
+        "pointer_moves": 0,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "exit_chord_20hz",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 20,
+      "duration_ms": 1000,
+      "events": [
+        {
+          "t_ms": 100.0,
+          "kind": "button",
+          "source": "select",
+          "down": true
+        },
+        {
+          "t_ms": 100.0,
+          "kind": "button",
+          "source": "start",
+          "down": true
+        },
+        {
+          "t_ms": 800.0,
+          "kind": "button",
+          "source": "select",
+          "down": false
+        },
+        {
+          "t_ms": 800.0,
+          "kind": "button",
+          "source": "start",
+          "down": false
+        }
+      ],
+      "expected": {
+        "distance_screen": 0.0,
+        "final_screen_x": 640.0,
+        "final_screen_y": 360.0,
+        "cursor_visible": 0,
+        "blocked": 0,
+        "exit_requests": 1,
+        "exit_request_count": 1,
+        "system_emergency": 0,
+        "pointer_moves": 0,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "exit_triple_l1_60",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 60,
+      "duration_ms": 1000,
+      "events": [
+        {
+          "t_ms": 100.0,
+          "kind": "button",
+          "source": "select",
+          "down": true
+        },
+        {
+          "t_ms": 100.0,
+          "kind": "button",
+          "source": "start",
+          "down": true
+        },
+        {
+          "t_ms": 100.0,
+          "kind": "button",
+          "source": "l1",
+          "down": true
+        },
+        {
+          "t_ms": 800.0,
+          "kind": "button",
+          "source": "select",
+          "down": false
+        },
+        {
+          "t_ms": 800.0,
+          "kind": "button",
+          "source": "start",
+          "down": false
+        },
+        {
+          "t_ms": 800.0,
+          "kind": "button",
+          "source": "l1",
+          "down": false
+        }
+      ],
+      "expected": {
+        "distance_screen": 0.0,
+        "final_screen_x": 640.0,
+        "final_screen_y": 360.0,
+        "cursor_visible": 0,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 1,
+        "pointer_moves": 0,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "start_then_select_60",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 60,
+      "duration_ms": 1000,
+      "events": [
+        {
+          "t_ms": 100.0,
+          "kind": "button",
+          "source": "start",
+          "down": true
+        },
+        {
+          "t_ms": 150.0,
+          "kind": "button",
+          "source": "select",
+          "down": true
+        },
+        {
+          "t_ms": 800.0,
+          "kind": "button",
+          "source": "select",
+          "down": false
+        },
+        {
+          "t_ms": 800.0,
+          "kind": "button",
+          "source": "start",
+          "down": false
+        }
+      ],
+      "expected": {
+        "distance_screen": 0.0,
+        "final_screen_x": 640.0,
+        "final_screen_y": 360.0,
+        "cursor_visible": 0,
+        "blocked": 0,
+        "exit_requests": 1,
+        "exit_request_count": 1,
+        "system_emergency": 0,
+        "pointer_moves": 0,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "native_exit_chord_60",
+      "host_id": "native-pad",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 60,
+      "duration_ms": 1000,
+      "events": [
+        {
+          "t_ms": 100.0,
+          "kind": "button",
+          "source": "select",
+          "down": true
+        },
+        {
+          "t_ms": 100.0,
+          "kind": "button",
+          "source": "start",
+          "down": true
+        },
+        {
+          "t_ms": 800.0,
+          "kind": "button",
+          "source": "select",
+          "down": false
+        },
+        {
+          "t_ms": 800.0,
+          "kind": "button",
+          "source": "start",
+          "down": false
+        }
+      ],
+      "expected": {
+        "distance_screen": 0.0,
+        "final_screen_x": 640.0,
+        "final_screen_y": 360.0,
+        "cursor_visible": 0,
+        "blocked": 0,
+        "exit_requests": 1,
+        "exit_request_count": 1,
+        "system_emergency": 0,
+        "pointer_moves": 0,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "focus_loss_neutral_gate_60",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 60,
+      "duration_ms": 600,
+      "events": [
+        {
+          "t_ms": 0.0,
+          "kind": "axis",
+          "lx": 1.0,
+          "ly": null
+        },
+        {
+          "t_ms": 10.0,
+          "kind": "button",
+          "source": "a",
+          "down": true
+        },
+        {
+          "t_ms": 10.0,
+          "kind": "button",
+          "source": "x",
+          "down": true
+        },
+        {
+          "t_ms": 200.0,
+          "kind": "focus",
+          "focused": false
+        },
+        {
+          "t_ms": 300.0,
+          "kind": "focus",
+          "focused": true
+        },
+        {
+          "t_ms": 400.0,
+          "kind": "button",
+          "source": "a",
+          "down": false
+        },
+        {
+          "t_ms": 400.0,
+          "kind": "button",
+          "source": "x",
+          "down": false
+        },
+        {
+          "t_ms": 400.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": null
+        },
+        {
+          "t_ms": 500.0,
+          "kind": "axis",
+          "lx": 1.0,
+          "ly": null
+        },
+        {
+          "t_ms": 600.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": null
+        }
+      ],
+      "expected": {
+        "distance_screen": 180.0,
+        "final_screen_x": 820.0,
+        "final_screen_y": 360.0,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 19,
+        "pointer_down_0": 1,
+        "pointer_up_0": 1,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 1,
+        "key_up": 1,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "disconnect_neutral_gate_60",
+      "host_id": "aether",
+      "stage_size": [
+        1280,
+        720
+      ],
+      "hz": 60,
+      "duration_ms": 600,
+      "events": [
+        {
+          "t_ms": 0.0,
+          "kind": "axis",
+          "lx": 1.0,
+          "ly": null
+        },
+        {
+          "t_ms": 10.0,
+          "kind": "button",
+          "source": "a",
+          "down": true
+        },
+        {
+          "t_ms": 200.0,
+          "kind": "connected",
+          "connected": false
+        },
+        {
+          "t_ms": 300.0,
+          "kind": "connected",
+          "connected": true
+        },
+        {
+          "t_ms": 400.0,
+          "kind": "button",
+          "source": "a",
+          "down": false
+        },
+        {
+          "t_ms": 400.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": null
+        },
+        {
+          "t_ms": 500.0,
+          "kind": "axis",
+          "lx": 1.0,
+          "ly": null
+        },
+        {
+          "t_ms": 600.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": null
+        }
+      ],
+      "expected": {
+        "distance_screen": 180.0,
+        "final_screen_x": 820.0,
+        "final_screen_y": 360.0,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 19,
+        "pointer_down_0": 1,
+        "pointer_up_0": 1,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "artemis_dpad_pointer_60",
+      "host_id": "artemis-compat",
+      "stage_size": [
+        1024,
+        768
+      ],
+      "hz": 60,
+      "duration_ms": 500,
+      "events": [
+        {
+          "t_ms": 0.0,
+          "kind": "button",
+          "source": "dpad_right",
+          "down": true
+        },
+        {
+          "t_ms": 500.0,
+          "kind": "button",
+          "source": "dpad_right",
+          "down": false
+        }
+      ],
+      "expected": {
+        "distance_screen": 224.99999999999886,
+        "final_screen_x": 864.9999999999989,
+        "final_screen_y": 360.0,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 30,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    },
+    {
+      "name": "artemis_window_resize_60",
+      "host_id": "artemis-compat",
+      "stage_size": [
+        1024,
+        768
+      ],
+      "hz": 60,
+      "duration_ms": 800,
+      "events": [
+        {
+          "t_ms": 0.0,
+          "kind": "axis",
+          "lx": 1.0,
+          "ly": null
+        },
+        {
+          "t_ms": 800.0,
+          "kind": "window",
+          "screen": [
+            1024,
+            768
+          ]
+        },
+        {
+          "t_ms": 800.0,
+          "kind": "axis",
+          "lx": 0.0,
+          "ly": null
+        }
+      ],
+      "expected": {
+        "distance_screen": 383.0,
+        "final_screen_x": 1023.0,
+        "final_screen_y": 360.0,
+        "cursor_visible": 1,
+        "blocked": 0,
+        "exit_requests": 0,
+        "exit_request_count": 0,
+        "system_emergency": 0,
+        "pointer_moves": 49,
+        "pointer_down_0": 0,
+        "pointer_up_0": 0,
+        "pointer_down_1": 0,
+        "pointer_up_1": 0,
+        "key_down": 0,
+        "key_up": 0,
+        "native_down": 0,
+        "native_up": 0,
+        "native_events": 0
+      },
+      "tolerance": {
+        "distance_screen": 0.05,
+        "final_screen_x": 0.05,
+        "final_screen_y": 0.05,
+        "cursor_visible": 0.0,
+        "blocked": 0.0,
+        "exit_requests": 0.0,
+        "exit_request_count": 0.0,
+        "system_emergency": 0.0,
+        "pointer_moves": 0.0,
+        "pointer_down_0": 0.0,
+        "pointer_up_0": 0.0,
+        "pointer_down_1": 0.0,
+        "pointer_up_1": 0.0,
+        "key_down": 0.0,
+        "key_up": 0.0,
+        "native_down": 0.0,
+        "native_up": 0.0,
+        "native_events": 0.0
+      }
+    }
+  ]
+}

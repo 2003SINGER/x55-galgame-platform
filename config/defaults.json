@@ -1,0 +1,62 @@
+{
+  "schema_version": 2,
+  "platform": {
+    "id": "x55-platform-v1",
+    "output": {
+      "width": 1280,
+      "height": 720
+    },
+    "display": {
+      "fit": "contain",
+      "background": "#000000"
+    }
+  },
+  "pointer": {
+    "max_speed_px_s": 600.0,
+    "deadzone": 0.16,
+    "curve_exponent": 1.35,
+    "dpad_speed_ratio": 0.75,
+    "clamp_to_view": true
+  },
+  "cursor": {
+    "owner": "none",
+    "hide_after_ms": 3000,
+    "shape": "none"
+  },
+  "input": {
+    "dpad_mode": "native_nav",
+    "focus": {
+      "release_all": true,
+      "require_neutral_on_refocus": true
+    },
+    "disconnect": {
+      "release_all": true,
+      "require_neutral_on_reconnect": true
+    },
+    "suspend": {
+      "release_all": true,
+      "require_neutral_on_resume": true
+    },
+    "click": {
+      "double_click": false
+    }
+  },
+  "exit": {
+    "chord": [
+      "select",
+      "start"
+    ],
+    "hold_ms": 600,
+    "emergency_chord": [
+      "l1",
+      "select",
+      "start"
+    ],
+    "emergency_owner": "rocknix"
+  },
+  "lifecycle": {
+    "single_instance": "reject",
+    "graceful_signal": "SIGTERM",
+    "grace_seconds": 5
+  }
+}

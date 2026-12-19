@@ -1,0 +1,168 @@
+{
+  "audit_schema_version": 1,
+  "dry_run": true,
+  "readonly": true,
+  "note": "Nothing is executed in dry-run. On device, only these read-only commands and file reads are used.",
+  "planned_commands": [
+    {
+      "label": "uname",
+      "argv": [
+        "uname",
+        "-a"
+      ]
+    },
+    {
+      "label": "df_storage",
+      "argv": [
+        "df",
+        "-m",
+        "/storage"
+      ]
+    },
+    {
+      "label": "systemctl_is_active_games_slice",
+      "argv": [
+        "systemctl",
+        "is-active",
+        "games.slice"
+      ]
+    },
+    {
+      "label": "systemctl_show_games_slice",
+      "argv": [
+        "systemctl",
+        "show",
+        "games.slice",
+        "--no-pager",
+        "-p",
+        "ActiveState,SubState,Slice,MainPID,TasksCurrent,MemoryCurrent"
+      ]
+    },
+    {
+      "label": "systemctl_running_scopes",
+      "argv": [
+        "systemctl",
+        "--no-pager",
+        "--plain",
+        "--no-legend",
+        "list-units",
+        "--type=scope",
+        "--state=running"
+      ]
+    },
+    {
+      "label": "systemctl_running_services",
+      "argv": [
+        "systemctl",
+        "--no-pager",
+        "--plain",
+        "--no-legend",
+        "list-units",
+        "--type=service",
+        "--state=running"
+      ]
+    },
+    {
+      "label": "systemctl_status_games_slice",
+      "argv": [
+        "systemctl",
+        "status",
+        "--no-pager",
+        "--lines=0",
+        "games.slice"
+      ]
+    },
+    {
+      "label": "sway_get_version",
+      "argv": [
+        "swaymsg",
+        "-t",
+        "get_version"
+      ]
+    },
+    {
+      "label": "sway_get_outputs",
+      "argv": [
+        "swaymsg",
+        "-t",
+        "get_outputs"
+      ]
+    },
+    {
+      "label": "sway_get_inputs",
+      "argv": [
+        "swaymsg",
+        "-t",
+        "get_inputs"
+      ]
+    },
+    {
+      "label": "sway_get_seats",
+      "argv": [
+        "swaymsg",
+        "-t",
+        "get_seats"
+      ]
+    },
+    {
+      "label": "sway_get_tree",
+      "argv": [
+        "swaymsg",
+        "-t",
+        "get_tree"
+      ]
+    },
+    {
+      "label": "pactl_info",
+      "argv": [
+        "pactl",
+        "info"
+      ]
+    },
+    {
+      "label": "pactl_default_sink",
+      "argv": [
+        "pactl",
+        "get-default-sink"
+      ]
+    },
+    {
+      "label": "pactl_sink_volume",
+      "argv": [
+        "pactl",
+        "get-sink-volume",
+        "@DEFAULT_SINK@"
+      ]
+    }
+  ],
+  "commands_pass_allowlist": true,
+  "planned_reads": {
+    "watch_paths": [
+      "/storage/.config/emulationstation/es_systems.cfg",
+      "/storage/x55-port-tests/entries",
+      "/storage/x55-port-tests/artemis/launch-direct.sh",
+      "/storage/x55-port-tests/renpy-batch/run.sh",
+      "/storage/x55-port-tests/majiro-test/x55-majiro-run.py",
+      "/storage/x55-port-tests/siglus/run.sh",
+      "/storage/x55-port-tests/mkxp-z/start.sh",
+      "/storage/x55-port-tests/electron-arm64/launch-mz.sh",
+      "/storage/x55-port-tests/yuris-kernel/yuris-kernel-port.sh",
+      "/storage/x55-port-tests/entries/gamelist.xml",
+      "/tmp/.process-kill-data"
+    ],
+    "entries_dir": "/storage/x55-port-tests/entries",
+    "proc": "/proc/<pid>/{comm,cmdline,cgroup}",
+    "sys": "/sys/devices/system/cpu/cpu*/cpufreq/scaling_governor",
+    "tmp": "/tmp/.process-kill*"
+  },
+  "forbidden_examples": [
+    "systemctl start/stop",
+    "swaymsg exec",
+    "kill",
+    "systemd-run",
+    "rm",
+    "chmod",
+    "tee",
+    "sudo"
+  ]
+}

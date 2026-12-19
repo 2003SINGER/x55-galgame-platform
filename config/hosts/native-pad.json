@@ -1,0 +1,75 @@
+{
+  "schema_version": 2,
+  "host_id": "native-pad",
+  "adapter_id": "native-pad-sim",
+  "lifecycle": "existing_service",
+  "service_unit": "x55-native-game.service",
+  "input_mode": "native",
+  "exit_method": "native_quit",
+  "display": {
+    "stage_size": [
+      1280,
+      720
+    ],
+    "fit": "contain"
+  },
+  "cursor": {
+    "owner": "none",
+    "hide_after_ms": 3000,
+    "shape": "none"
+  },
+  "input": {
+    "dpad_mode": "native_nav"
+  },
+  "exit": {
+    "normal_chord": true
+  },
+  "bindings": [
+    {
+      "action": "confirm",
+      "source": "a",
+      "emit": "native:confirm"
+    },
+    {
+      "action": "back",
+      "source": "b",
+      "emit": "native:cancel"
+    },
+    {
+      "action": "start",
+      "source": "start",
+      "emit": "native:start"
+    },
+    {
+      "action": "history",
+      "source": "y",
+      "emit": "native:history"
+    },
+    {
+      "action": "hide",
+      "source": "x",
+      "emit": "native:hide"
+    },
+    {
+      "action": "dpad_up",
+      "source": "dpad_up",
+      "emit": "native:dpad_up"
+    },
+    {
+      "action": "dpad_down",
+      "source": "dpad_down",
+      "emit": "native:dpad_down"
+    },
+    {
+      "action": "dpad_left",
+      "source": "dpad_left",
+      "emit": "native:dpad_left"
+    },
+    {
+      "action": "dpad_right",
+      "source": "dpad_right",
+      "emit": "native:dpad_right"
+    }
+  ],
+  "notes": "Generic native-gamepad reference host (SDL GameController/Chromium Gamepad style). It must not instantiate a virtual pointer or cursor. lifecycle existing_service is recognized; the offline launch prototype does not create a second manager for it."
+}

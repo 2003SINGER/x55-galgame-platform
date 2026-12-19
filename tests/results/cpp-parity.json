@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "compiler": "D:\\Tools\\winlibs\\mingw64\\bin\\g++.EXE",
+  "cases": 24,
+  "mismatches": [],
+  "compile_command": [
+    "D:\\Tools\\winlibs\\mingw64\\bin\\g++.EXE",
+    "-std=c++17",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "-I",
+    "D:\\desk\\X55\\x55-platform-v1\\cpp\\include",
+    "D:\\desk\\X55\\x55-platform-v1\\cpp\\tests\\shared_vector_runner.cpp",
+    "-o",
+    "C:\\Users\\2003SI~1\\AppData\\Local\\Temp\\TEMP\\x55-cpp-parity-xiewqt8r\\shared_vector_runner.exe",
+    "-static-libgcc",
+    "-static-libstdc++"
+  ],
+  "compile_returncode": 0,
+  "run_returncode": 0,
+  "expected_cases": 24
+}

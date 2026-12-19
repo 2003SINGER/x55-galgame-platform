@@ -1,0 +1,49 @@
+{
+  "schema_version": 2,
+  "host_id": "artemis-compat",
+  "adapter_id": "artemis-sim",
+  "lifecycle": "x55_run",
+  "input_mode": "internal_pointer",
+  "exit_method": "sigterm",
+  "display": {
+    "stage_size": [
+      1024,
+      768
+    ],
+    "fit": "contain"
+  },
+  "cursor": {
+    "owner": "game",
+    "hide_after_ms": 3000,
+    "shape": "game_native"
+  },
+  "input": {
+    "dpad_mode": "pointer"
+  },
+  "exit": {
+    "normal_chord": true
+  },
+  "bindings": [
+    {
+      "action": "confirm",
+      "source": "a",
+      "emit": "pointer_left"
+    },
+    {
+      "action": "back",
+      "source": "b",
+      "emit": "key:0x1b"
+    },
+    {
+      "action": "hide",
+      "source": "x",
+      "emit": "key:0x08"
+    },
+    {
+      "action": "history",
+      "source": "y",
+      "emit": "key:0x26"
+    }
+  ],
+  "notes": "Reference artemis-compat policy. Internal pointer is maintained in stage coordinates after converting screen-space motion by 1/sdl_scale; the host does not draw a cursor when the game provides one. START binding is intentionally left unset until the host's native menu key is verified."
+}

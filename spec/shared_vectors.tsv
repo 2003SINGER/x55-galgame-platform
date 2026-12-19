@@ -1,0 +1,654 @@
+# X55 shared input policy vectors (generated; do not edit by hand)
+# Python: tests/test_cpp_parity.py; C++: cpp/tests/shared_vector_runner.cpp
+CASE full_right_20
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 20
+DURATION 500
+AXIS 0.0 1.0 0.0
+AXIS 500.0 0.0 0.0
+END
+CASE full_right_30
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 30
+DURATION 500
+AXIS 0.0 1.0 0.0
+AXIS 500.0 0.0 0.0
+END
+CASE full_right_60
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 60
+DURATION 500
+AXIS 0.0 1.0 0.0
+AXIS 500.0 0.0 0.0
+END
+CASE full_right_120
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 120
+DURATION 500
+AXIS 0.0 1.0 0.0
+AXIS 500.0 0.0 0.0
+END
+CASE artemis_1024_full_right_60
+MODE internal_pointer
+DPAD pointer
+CURSOR_HOST 0
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1024 768
+BIND a pointer_left
+BIND b key:0x1b
+BIND x key:0x08
+BIND y key:0x26
+HZ 60
+DURATION 500
+AXIS 0.0 1.0 0.0
+AXIS 500.0 0.0 0.0
+END
+CASE artemis_ultrawide_full_right_60
+MODE internal_pointer
+DPAD pointer
+CURSOR_HOST 0
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 2560 1080
+BIND a pointer_left
+BIND b key:0x1b
+BIND x key:0x08
+BIND y key:0x26
+HZ 60
+DURATION 500
+AXIS 0.0 1.0 0.0
+AXIS 500.0 0.0 0.0
+END
+CASE diagonal_200ms_60
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 60
+DURATION 200
+AXIS 0.0 1.0 1.0
+AXIS 200.0 0.0 0.0
+END
+CASE below_deadzone_60
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 60
+DURATION 500
+AXIS 0.0 0.15 0.0
+AXIS 500.0 0.0 0.0
+END
+CASE half_stick_1000_60
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 60
+DURATION 1000
+AXIS 0.0 0.5 0.0
+AXIS 1000.0 0.0 0.0
+END
+CASE cursor_visible_3499_60
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 60
+DURATION 3499
+AXIS 0.0 1.0 0.0
+AXIS 500.0 0.0 0.0
+END
+CASE cursor_hidden_3500_60
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 60
+DURATION 3500
+AXIS 0.0 1.0 0.0
+AXIS 500.0 0.0 0.0
+END
+CASE short_click_20hz_aether
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 20
+DURATION 100
+BUTTON 10.0 a 1
+BUTTON 30.0 a 0
+END
+CASE short_click_and_back_60hz_artemis
+MODE internal_pointer
+DPAD pointer
+CURSOR_HOST 0
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1024 768
+BIND a pointer_left
+BIND b key:0x1b
+BIND x key:0x08
+BIND y key:0x26
+HZ 60
+DURATION 120
+BUTTON 10.0 a 1
+BUTTON 30.0 a 0
+BUTTON 60.0 b 1
+BUTTON 80.0 b 0
+END
+CASE native_tap_60
+MODE native
+DPAD native_nav
+CURSOR_HOST 0
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a native:confirm
+BIND b native:cancel
+BIND start native:start
+BIND y native:history
+BIND x native:hide
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 60
+DURATION 100
+BUTTON 10.0 a 1
+BUTTON 40.0 a 0
+END
+CASE start_alone_aether_60
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 60
+DURATION 400
+BUTTON 100.0 start 1
+BUTTON 250.0 start 0
+END
+CASE exit_chord_60
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 60
+DURATION 1000
+BUTTON 100.0 select 1
+BUTTON 100.0 start 1
+BUTTON 800.0 select 0
+BUTTON 800.0 start 0
+END
+CASE exit_chord_20hz
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 20
+DURATION 1000
+BUTTON 100.0 select 1
+BUTTON 100.0 start 1
+BUTTON 800.0 select 0
+BUTTON 800.0 start 0
+END
+CASE exit_triple_l1_60
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 60
+DURATION 1000
+BUTTON 100.0 select 1
+BUTTON 100.0 start 1
+BUTTON 100.0 l1 1
+BUTTON 800.0 select 0
+BUTTON 800.0 start 0
+BUTTON 800.0 l1 0
+END
+CASE start_then_select_60
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 60
+DURATION 1000
+BUTTON 100.0 start 1
+BUTTON 150.0 select 1
+BUTTON 800.0 select 0
+BUTTON 800.0 start 0
+END
+CASE native_exit_chord_60
+MODE native
+DPAD native_nav
+CURSOR_HOST 0
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a native:confirm
+BIND b native:cancel
+BIND start native:start
+BIND y native:history
+BIND x native:hide
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 60
+DURATION 1000
+BUTTON 100.0 select 1
+BUTTON 100.0 start 1
+BUTTON 800.0 select 0
+BUTTON 800.0 start 0
+END
+CASE focus_loss_neutral_gate_60
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 60
+DURATION 600
+AXIS 0.0 1.0 0.0
+BUTTON 10.0 a 1
+BUTTON 10.0 x 1
+FOCUS 200.0 0
+FOCUS 300.0 1
+BUTTON 400.0 a 0
+BUTTON 400.0 x 0
+AXIS 400.0 0.0 0.0
+AXIS 500.0 1.0 0.0
+AXIS 600.0 0.0 0.0
+END
+CASE disconnect_neutral_gate_60
+MODE internal_pointer
+DPAD native_nav
+CURSOR_HOST 1
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1280 720
+BIND a pointer_left
+BIND b pointer_right
+BIND start pointer_right
+BIND x key:0x20
+BIND y key:0x21
+BIND dpad_up native:dpad_up
+BIND dpad_down native:dpad_down
+BIND dpad_left native:dpad_left
+BIND dpad_right native:dpad_right
+HZ 60
+DURATION 600
+AXIS 0.0 1.0 0.0
+BUTTON 10.0 a 1
+CONNECTED 200.0 0
+CONNECTED 300.0 1
+BUTTON 400.0 a 0
+AXIS 400.0 0.0 0.0
+AXIS 500.0 1.0 0.0
+AXIS 600.0 0.0 0.0
+END
+CASE artemis_dpad_pointer_60
+MODE internal_pointer
+DPAD pointer
+CURSOR_HOST 0
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1024 768
+BIND a pointer_left
+BIND b key:0x1b
+BIND x key:0x08
+BIND y key:0x26
+HZ 60
+DURATION 500
+BUTTON 0.0 dpad_right 1
+BUTTON 500.0 dpad_right 0
+END
+CASE artemis_window_resize_60
+MODE internal_pointer
+DPAD pointer
+CURSOR_HOST 0
+EXIT_NORMAL 1
+DEADZONE 0.16
+EXPONENT 1.35
+MAX_SPEED 600.0
+DPAD_RATIO 0.75
+HIDE_MS 3000
+HOLD_MS 600
+SCREEN 1280 720
+STAGE 1024 768
+BIND a pointer_left
+BIND b key:0x1b
+BIND x key:0x08
+BIND y key:0x26
+HZ 60
+DURATION 800
+AXIS 0.0 1.0 0.0
+STAGE_AT 800.0 1024 768 1024 768
+AXIS 800.0 0.0 0.0
+END

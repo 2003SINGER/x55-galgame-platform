@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "game_id": "aikagi-2",
+  "name": "爱之钥2",
+  "default_host": "artemis-compat",
+  "hosts": {
+    "artemis-compat": {
+      "resource_path": "/storage/x55-tf2/x55-tf2-games/aikagi-2",
+      "save_root": "saves/aikagi-2/artemis-compat",
+      "overrides": {
+        "display": {
+          "stage_size": [
+            1024,
+            768
+          ]
+        }
+      },
+      "save_root_actual": null
+    },
+    "aether": {
+      "resource_path": "/storage/x55-tf2/x55-tf2-games/aikagi-2",
+      "save_root": "saves/aikagi-2/aether",
+      "overrides": {
+        "display": {
+          "stage_size": [
+            1280,
+            720
+          ]
+        }
+      },
+      "save_root_actual": null
+    },
+    "native-pad": {
+      "resource_path": "/storage/x55-tf2/x55-tf2-games/aikagi-2",
+      "save_root": "saves/aikagi-2/native-pad",
+      "overrides": {
+        "display": {
+          "stage_size": [
+            1280,
+            720
+          ]
+        }
+      },
+      "save_root_actual": null
+    }
+  }
+}
